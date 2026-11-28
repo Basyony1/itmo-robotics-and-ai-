@@ -1,0 +1,6 @@
+# Lab 6: Controllers in input-output form
+# Лабораторная работа №6: Регуляторы в форме вход-выход
+
+**EN:** Input-output controllers for linear control systems. Control tasks: stabilization and asymptotic tracking. PID and general-form controllers, physically realizable structures. Internal model principle for tracking harmonic signals. Quality indicators: settling time and overshoot. Standard characteristic polynomials: Butterworth and binomial Newton distributions. Similarity theorem and standard transient response method for controller tuning. Synthesis of controllers and analysis of the influence of system zeros on dynamic performance.
+
+**RU:** Регуляторы в форме вход-выход для линейных систем управления. Задачи управления: стабилизация и асимптотическое слежение. ПИД-регуляторы и регуляторы общего вида, физически реализуемые структуры. Принцип внутренней модели для слежения за гармоническими сигналами. Показатели качества: время переходного процесса и перерегулирование. Типовые характеристические полиномы: распределения Баттерворта и биномиальное Ньютона. Теорема подобия и метод стандартных переходных функций для настройки регуляторов. Синтез регуляторов и анализ влияния нулей системы на динамические показатели.
