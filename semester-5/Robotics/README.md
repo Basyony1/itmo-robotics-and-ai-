@@ -1,9 +1,7 @@
 # Robotics
-
-Lab reports for the course "Программирование промышленных роботов" (Robotics), ITMO University, Faculty of Control Systems and Robotics, group R3336.
+Lab reports for the course "Программирование промышленных роботов" (Robotics), ITMO University, Faculty of Control Systems and Robotics.
 
 Robot: Mitsubishi Melfa RV-3SDB, programmed in MELFA BASIC through CIROS Studio.
-
 | Lab | Topic | File |
 |-----|-------|------|
 | 1 | Преобразования координат и циклы (coordinate transformations and loops) | [Lab1/Lab1_Robotics.pdf](Lab1/Lab1_Robotics.pdf) |
