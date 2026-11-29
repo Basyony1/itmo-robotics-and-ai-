@@ -2,7 +2,6 @@
 
 **Course:** Программирование промышленных роботов (Robotics), ITMO University
 **Robot:** Mitsubishi Melfa RV-3SDB, programmed in MELFA BASIC via CIROS Studio
-**Group:** R3336
 
 ## Goal
 Write a program that checks for parts in a row of three in an infinite loop, using one saved point and offsets.
